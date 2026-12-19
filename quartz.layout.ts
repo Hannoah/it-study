@@ -12,6 +12,7 @@ export const sharedPageComponents: SharedLayout = {
         limit: 10,
         showTags: true,
         linkToMore: false,
+        filter: (f) => f.slug !== "index",
       }),
       condition: (page) => page.fileData.slug === "index",
     }),
