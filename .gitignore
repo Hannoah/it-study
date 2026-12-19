@@ -1,4 +1,6 @@
 .DS_Store
-_site/
 .squad/
 .claude/
+node_modules/
+public/
+.quartz-cache/
