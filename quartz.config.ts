@@ -12,9 +12,7 @@ const config: QuartzConfig = {
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: null,
-    },
+    analytics: null,
     locale: "ko-KR",
     baseUrl: "hannoah.github.io/it-study",
     ignorePatterns: ["private", "templates", ".obsidian"],
